@@ -1,9 +1,10 @@
-arr = [12, 45, 7, 89, 23]
+emy=[10,29,393,232,22]
 
-largest = arr[0]
+count=0
 
-for num in arr:
-    if num > largest:
-        largest = num
+for i in emy:
+    if i%2==0:
+        count=count+i
 
-print(largest)
+
+print(count)
