@@ -1,10 +1,1 @@
-nums = [1, 2, 2, 3, 3, 3]
-frequency = {}
-
-for num in nums:
-    if num in frequency:
-        frequency[num] += 1
-    else:
-        frequency[num] = 1
-
-print(frequency)
+arr = [12, 7, 9, 20, 15, 18, 21, 30, 33]

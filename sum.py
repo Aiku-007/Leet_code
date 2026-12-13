@@ -1,10 +1,10 @@
-emy=[10,29,393,232,22]
+emy= [12, 7, 9, 20, 15, 18, 21]
 
-count=0
+sum=0
 
 for i in emy:
-    if i%2==0:
-        count=count+i
+    if i%2==1:
+        sum=sum+i
 
 
-print(count)
+print(sum)
